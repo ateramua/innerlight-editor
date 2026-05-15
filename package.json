@@ -1,9 +1,9 @@
 {
-  "name": "code-oss-dev",
+  "name": "quantumide-dev",
   "version": "1.121.0",
   "distro": "9897f32f1899b7b2c8e5d0701c5d99458bb8de9e",
   "author": {
-    "name": "Microsoft Corporation"
+    "name": "QuantumIDE personal fork (MIT / VS Code OSS)"
   },
   "license": "MIT",
   "main": "./out/main.js",
@@ -20,6 +20,7 @@
     "preinstall": "node build/npm/preinstall.ts",
     "postinstall": "node build/npm/postinstall.ts",
     "compile": "npm run gulp compile",
+    "rebuild-native-modules": "npm rebuild",
     "compile-check-ts-native": "tsgo --project ./src/tsconfig.json --noEmit --skipLibCheck",
     "watch": "npm-run-all2 -lp watch-client-transpile watch-client watch-extensions watch-copilot",
     "watchd": "deemon npm run watch",
